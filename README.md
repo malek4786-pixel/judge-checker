@@ -1,4 +1,4 @@
-# judge-checker
+.# judge-checker
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25670838.svg)](https://doi.org/10.5281/zenodo.25670838)
 [![Example judge kappa 0.68, interval 0.58 to 0.78](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAde-Adeleke%2Fjudge-checker%2Fmain%2Fexamples%2Fbadge.json&label=example%20judge%20kappa)](#readme-badge)
